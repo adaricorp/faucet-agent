@@ -1,6 +1,6 @@
 module faucet_agent
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/golang/snappy v1.0.0
