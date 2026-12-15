@@ -114,8 +114,8 @@ require (
 	google.golang.org/api v0.317.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
 	google.golang.org/grpc v1.85.0 // indirect
-	k8s.io/apimachinery v0.37.3 // indirect
-	k8s.io/client-go v0.37.3 // indirect
+	k8s.io/apimachinery v0.37.4 // indirect
+	k8s.io/client-go v0.37.4 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd // indirect
 )
